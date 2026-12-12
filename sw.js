@@ -1,4 +1,4 @@
-const CACHE_NAME = 'triphost-shell-v33';
+const CACHE_NAME = 'triphost-shell-v34';
 const CORE_ASSETS = [
   './',
   './index.html',
